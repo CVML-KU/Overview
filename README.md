@@ -22,8 +22,8 @@ Researching intelligent visual and audio analytics for security, environmental m
 | 📘 Title / Paper | 📝 Description | 🗂️ Repository | 🏅 Venue | 🎬 Demo |
 |------------------|----------------|---------------|-----------|-----------|
 | [**STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection**](https://arxiv.org/abs/2504.02823) | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | [STING-BEE](https://github.com/Divs1159/STING-BEE) | CVPR'25-Highlight| [Demo](https://youtu.be/_efmQW2nSGw) |
-| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | https://github.com/dummy-repo | CVPR 25 Highlight | https://youtube.com/dummy-demo |
-| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | https://github.com/dummy-repo | CVPR 25 Highlight | https://youtube.com/dummy-demo |
+| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | Repo | CVPR'25-Highlight | Demo |
+| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | Repo | CVPR'25-Highlight | Demo|
 
 ---
 
@@ -35,9 +35,9 @@ We develop advanced computer vision and machine learning methods for the analysi
 
 | 📘 Title / Paper | 📝 Description | 🗂️ Repository | 🏅 Venue | 🎬 Demo |
 |------------------|----------------|---------------|-----------|-----------|
-| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | https://github.com/dummy-repo | CVPR 25 Highlight | https://youtube.com/dummy-demo |
-| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | https://github.com/dummy-repo | CVPR 25 Highlight | https://youtube.com/dummy-demo |
-| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | https://github.com/dummy-repo | CVPR 25 Highlight | https://youtube.com/dummy-demo |
+| [**DyCON: Dynamic Uncertainty-aware Consistency and Contrastive Learning for Semi-supervised Medical Image Segmentation**](https://arxiv.org/abs/2504.04566) | A dynamic uncertainty-aware semi-supervised segmentation framework for robust learning under class imbalance. | [DyCON](https://github.com/KU-CVML/DyCON)| CVPR'25| https://youtube.com/dummy-demo |
+| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | Repo | CVPR'25 | Demo |
+| **STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection** | A domain-aware vision-language model to support multimodal X-ray security tasks (Grounding, VQA, and scene understanding). | Repo | CVPR'25 | Demo |
 
 ---
 
